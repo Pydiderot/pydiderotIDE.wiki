@@ -29,7 +29,22 @@ affiche_fenetre()
 **Attention:** Il faut désactiver l'affichage de variables dans thonny pour pouvoir utiliser cette librairie.
 
 ## Techniquement
-La modi
+La principale modification par rapport à la version de Olivier Brebant est de créer une variable globale `fenetre`.
+Cela simplifie l'utilisation pour les élèves car on passe de 
+```
+fen = creer_fenetre()
+fen.trace_point(5,5,couleur='blue',taille=5)
+fen.loop()
+```
+
+à
+```
+creer_fenetre()
+trace_point(5,5,couleur='blue',taille=5)
+affiche_fenetre()
+```
+Par contre cela limite l'utilisation de cette librairie à une unique instance de l’objet `fenetre`
+    
 
 ## Problème de licence
 La version distribuée par l'Académie d'Aix-Marseille n'indique pas de licence mais présente l'en-tête suivante:
