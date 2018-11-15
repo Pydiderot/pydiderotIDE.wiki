@@ -9,7 +9,7 @@ Pour citer l'auteur:
 
 ## A quoi ca sert?
 A tracer un graphique **non dynamique** muni (ou non) d'un repère.
-On peut par exemple construire facilement un traceur de courbe.
+On peut par exemple construire facilement un [traceur de courbes](https://gist.github.com/cspaier/3c67ddb66218ee53e7deaef6a61aeb8a).
 
 Par non dynamique, j’entends qu'on ne peut pas facilement utiliser cette librairie pour interagir directement avec les objets. Par exemple cette librairie n'est pas adaptée au codage d'un jeu de type pong ou même d'un objet en mouvement.
 
