@@ -8,7 +8,17 @@ Pour citer l'auteur:
 
 > [...] voici un petit 'module' [...] qui permet de créer une fenêtre sur écran, muni d'un repère mathématique, modifiable à la souris (zoom, déplacement...) et avec quelques commandes pour dessiner des objets élémentaires (points, lignes, rectangle, texte...).
 
-
+## Comment l'utiliser
+```
+from graphique import *
+creer_graphique()
+tracer_point(5,3)
+trace_segment(-10,-4,8,7,couleur='red', taille = 2)
+trace_rectangle(1,1,8,4,couleur='black', taille = 4, remplissage='yellow')
+trace_point(5,5,couleur='blue',taille=5)
+trace_point(6,7,couleur='blue',taille=5,forme='croix')
+trace_texte(-3,3,"Un texte",couleur = 'blue')
+```
 ## Problème de licence
 La version distribuée par l'Académie d'Aix-Marseille n'indique pas de licence mais présente l'en-tête suivante:
 ```
