@@ -9,11 +9,13 @@ Pour citer l'auteur:
 > [...] voici un petit 'module' [...] qui permet de créer une fenêtre sur écran, muni d'un repère mathématique, modifiable à la souris (zoom, déplacement...) et avec quelques commandes pour dessiner des objets élémentaires (points, lignes, rectangle, texte...).
 
 
-## Licence
+## Problème de licence
 La version distribuée par l'Académie d'Aix-Marseille n'indique pas de licence mais présente l'en-tête suivante:
 ```
 ## Ce module a ete ecrit par Olivier Brebant en aout 2011
 ## On peut l'utiliser librement
 ```
+
+Voir cette [issue](https://github.com/cspaier/thonny/issues/1).
 
 
