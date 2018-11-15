@@ -10,15 +10,25 @@ Pour citer l'auteur:
 
 ## Comment l'utiliser
 ```
+# On importe la librairie
 from graphique import *
+
+# On initialise la fenetre
 creer_graphique()
+
+# On créé des objects geométriques
 tracer_point(5,3)
 trace_segment(-10,-4,8,7,couleur='red', taille = 2)
 trace_rectangle(1,1,8,4,couleur='black', taille = 4, remplissage='yellow')
 trace_point(5,5,couleur='blue',taille=5)
 trace_point(6,7,couleur='blue',taille=5,forme='croix')
 trace_texte(-3,3,"Un texte",couleur = 'blue')
+
+# On affiche la fenetre
+affiche_fenetre()
 ```
+
+## Techniquement
 ## Problème de licence
 La version distribuée par l'Académie d'Aix-Marseille n'indique pas de licence mais présente l'en-tête suivante:
 ```
