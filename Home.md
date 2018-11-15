@@ -2,7 +2,7 @@ Pour l'instant, les informations importantes se trouvent dans le [readme](https:
 
 Documentation des libraries:
 
-* graphique
+* [Graphique](https://github.com/cspaier/thonny/wiki/Graphique)
 * lycee
 * lycee_graph
 
