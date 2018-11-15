@@ -54,7 +54,7 @@ creer_fenetre()
 trace_point(5,5,couleur='blue',taille=5)
 affiche_fenetre()
 ```
-Par contre cela limite l'utilisation de cette librairie à une unique instance de l’objet `fenetre`
+Par contre cela limite l'utilisation de cette librairie à une unique instance de l’objet `fenetre`. Limitation raisonnable dans un cadre pédagogique.
     
 
 ## Problème de licence
