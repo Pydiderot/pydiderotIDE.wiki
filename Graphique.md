@@ -7,6 +7,7 @@ Pour citer l'auteur:
 > [...] voici un petit 'module' [...] qui permet de créer une fenêtre sur écran, muni d'un repère mathématique, modifiable à la souris (zoom, déplacement...) et avec quelques commandes pour dessiner des objets élémentaires (points, lignes, rectangle, texte...).
 
 ## Comment l'utiliser
+
 ```
 # On importe la librairie
 from graphique import *
@@ -25,8 +26,11 @@ trace_texte(-3,3,"Un texte",couleur = 'blue')
 # On affiche la fenetre
 affiche_fenetre()
 ```
+**Attention:** Il faut désactiver l'affichage de variables dans thonny pour pouvoir utiliser cette librairie.
 
 ## Techniquement
+La modi
+
 ## Problème de licence
 La version distribuée par l'Académie d'Aix-Marseille n'indique pas de licence mais présente l'en-tête suivante:
 ```
