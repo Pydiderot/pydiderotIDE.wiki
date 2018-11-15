@@ -10,7 +10,7 @@ Pour citer l'auteur:
 ## A quoi ca sert?
 A tracer un graphique **non dynamique** muni ou non d'un repère.
 
-Par non dynamique, j’entends qu'on ne peut pas facilement utiliser en l'état cette librairie pour interagir directement avec les objets. Par exemple cette librairie n'est pas adaptée au codage d'un jeu de type pong.
+Par non dynamique, j’entends qu'on ne peut pas facilement utiliser cette librairie pour interagir directement avec les objets. Par exemple cette librairie n'est pas adaptée au codage d'un jeu de type pong.
 
 On peut par contre construire facilement un traceur de courbe ou tout autre graphique statique.
 
