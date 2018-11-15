@@ -41,7 +41,7 @@ affiche_fenetre()
 Le coté non dynamique mentionné plus haut vient de l'utilisation de Tkinter. C'est [techniquement possible](https://stackoverflow.com/questions/459083/how-do-you-run-your-own-code-alongside-tkinters-event-loop) avec la méthode [after](http://effbot.org/tkinterbook/widget.htm#Tkinter.Widget.after-method) mais pas réaliste dans un cadre pédagogique.
 
 La principale modification par rapport à la version de Olivier Brebant est de créer une variable globale `fenetre`.
-Cela simplifie l'utilisation pour les élèves car on passe de 
+Cela simplifie l'utilisation pour les élèves auquel on cache le coté méthodes et attributs de la programmation orientée objet. Concrètement, on passe d'une utilisation:
 ```
 fen = creer_fenetre()
 fen.trace_point(5,5,couleur='blue',taille=5)
