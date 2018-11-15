@@ -6,6 +6,14 @@ Pour citer l'auteur:
 
 > [...] voici un petit 'module' [...] qui permet de créer une fenêtre sur écran, muni d'un repère mathématique, modifiable à la souris (zoom, déplacement...) et avec quelques commandes pour dessiner des objets élémentaires (points, lignes, rectangle, texte...).
 
+
+## A quoi ca sert?
+A tracer un graphique **non dynamique** muni ou non d'un repère.
+
+Par non dynamique, j’entends qu'on ne peut pas facilement utiliser en l'état cette librairie pour interagir directement avec les objets. Par exemple cette librairie n'est pas adaptée au codage d'un jeu de type pong.
+
+On peut par contre construire facilement un traceur de courbe ou tout autre graphique statique.
+
 ## Comment l'utiliser
 
 ```
@@ -30,7 +38,7 @@ affiche_fenetre()
 
 ## Techniquement
 
-On utilise Tkinter. Ce n'est pas événementiel. 
+Le coté non dynamique mentionné plus haut vient de l'utilisation de Tkinter. C'est [techniquement possible](https://stackoverflow.com/questions/459083/how-do-you-run-your-own-code-alongside-tkinters-event-loop) avec la méthode [after](http://effbot.org/tkinterbook/widget.htm#Tkinter.Widget.after-method) mais pas réaliste dans un cadre pédagogique.
 
 La principale modification par rapport à la version de Olivier Brebant est de créer une variable globale `fenetre`.
 Cela simplifie l'utilisation pour les élèves car on passe de 
