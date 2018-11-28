@@ -21,7 +21,7 @@ Par non dynamique, j’entends qu'on ne peut pas facilement utiliser cette libra
 from graphique import *
 
 # On initialise la fenetre
-creer_graphique()
+creer_fenetre()
 
 # On créé des objects geométriques
 trace_point(5,3)
