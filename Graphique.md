@@ -1,6 +1,6 @@
 Cette [bibliothèque](https://github.com/cspaier/thonny/blob/diderot/Thonny/Lib/site-packages/graphique.py) facilite l'affichage d'une fenêtre munie d'un repère interactif (zoom, déplacement). Des fonctions sont disponibles pour tracer des objets géométriques simples.
 
-C'est une Version légèrement modifiée de [cette librairie](https://www.pedagogie.ac-aix-marseille.fr/jcms/c_122350/fr/ressources-graphiques-pour-python) écrite par Olivier Brebant en 2011 et publié par l'académie d'Aix-Marseille en 2012.
+C'est une Version légèrement modifiée de [cette librairie](https://www.pedagogie.ac-aix-marseille.fr/jcms/c_122350/fr/ressources-graphiques-pour-python) écrite par Olivier Brebant en 2011 et publié par l'académie d'Aix-Marseille en 2012, sous licence MIT depuis npvembre 2018.
 
 Pour citer l'auteur:
 
@@ -32,7 +32,7 @@ trace_point(6,7,couleur='blue',taille=5,forme='croix')
 trace_texte(-3,3,"Un texte",couleur = 'blue')
 
 # On affiche la fenetre
-affiche_fenetre()
+affiche_graphique()
 ```
 **Attention:** Il faut désactiver l'affichage de variables dans thonny pour pouvoir utiliser cette librairie.
 
