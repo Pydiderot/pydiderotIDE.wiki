@@ -54,16 +54,6 @@ creer_fenetre()
 trace_point(5,5,couleur='blue',taille=5)
 affiche_fenetre()
 ```
+
 Par contre cela limite l'utilisation de cette librairie à une unique instance de l’objet `fenetre`. Limitation raisonnable dans un cadre pédagogique. Faux, contre exemple avec  [2fenetresEnMemeTemps.py](https://github.com/al-coloic/thonny/blob/diderot/2fenetresEnMemeTemps.py).      
-    
-
-## Changement de licence
-La version distribuée par l'Académie d'Aix-Marseille n'indiquait pas de licence mais présente l'en-tête suivante:
-```
-## Ce module a ete ecrit par Olivier Brebant en aout 2011
-## On peut l'utiliser librement
-```
-
-La licence est MIT depuis novembre 2018 avec l'accord d'Olivier Brebant.
-
 
