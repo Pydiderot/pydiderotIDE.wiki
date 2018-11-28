@@ -24,7 +24,7 @@ from graphique import *
 creer_graphique()
 
 # On créé des objects geométriques
-tracer_point(5,3)
+trace_point(5,3)
 trace_segment(-10,-4,8,7,couleur='red', taille = 2)
 trace_rectangle(1,1,8,4,couleur='black', taille = 4, remplissage='yellow')
 trace_point(5,5,couleur='blue',taille=5)
