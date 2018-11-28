@@ -54,7 +54,7 @@ creer_fenetre()
 trace_point(5,5,couleur='blue',taille=5)
 affiche_fenetre()
 ```
-Par contre cela limite l'utilisation de cette librairie à une unique instance de l’objet `fenetre`. Limitation raisonnable dans un cadre pédagogique.
+Par contre cela limite l'utilisation de cette librairie à une unique instance de l’objet `fenetre`. Limitation raisonnable dans un cadre pédagogique. Faux, contre exemple avec  [2fenetresEnMemeTemps.py](https://github.com/al-coloic/thonny/blob/diderot/2fenetresEnMemeTemps.py).      
     
 
 ## Changement de licence
